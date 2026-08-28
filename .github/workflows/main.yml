@@ -40,7 +40,7 @@ jobs:
       # ATENÇÃO: se os ficheiros fase*.py estiverem numa subpasta (ex: sp500_heatmap/),
       # muda esta linha para "cd sp500_heatmap && python3 fase4_versao_final.py"
       - name: Correr a aplicação (gera o HTML em ./dist)
-        run: python3 fase4_versao_final.py
+        run: python3 fase6_filtro_interativo.py
 
       - name: Preparar artefacto para o GitHub Pages
         uses: actions/upload-pages-artifact@v3
