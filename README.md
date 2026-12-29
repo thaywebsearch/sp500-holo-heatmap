@@ -1,6 +1,8 @@
 🔥 S&P 500 Heatmap – Visualização de Performance Diária
 Este projeto recria a experiência visual do Finviz.com, apresentando um heatmap interativo do S&P 500 que destaca a performance diária das maiores empresas do índice. Cada bloco representa uma empresa, com tamanho proporcional à capitalização de mercado e cor baseada na variação percentual do dia — verde para ganhos, vermelho para perdas.
 
+https://github.com/thaywebsearch/sp500-holo-heatmap/discussions/1
+
 A aplicação permite analisar rapidamente:
 
 Tendências setoriais (Tecnologia, Saúde, Financeiro, Energia, etc.)
